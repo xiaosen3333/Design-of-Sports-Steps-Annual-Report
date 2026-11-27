@@ -1,7 +1,7 @@
 # 简介
 运动步数数据是人们日常生活中的一部分，可以反映他们的活动水平和健康状况。通过将这些数据转化为艺术图表作品，可以**让用户以更加直观和有趣的方式了解自己的活动习惯，并激励他们更加关注健康和运动。**
 
-我们根据1-12月份日均运动步数，绘制折线图，利用AIGC技术风格化，**转化为四季风景矢量插画，折线图将作为山峰起伏的基础轮廓参考，将每月的步数变化巧妙地融入到四季的山峰起伏之中。**每一个山峰的高低不仅代表了该月的活动量，也象征着挑战与成就，激励用户追求更高的健康目标。
+我们根据1-12月份日均运动步数，绘制折线图，利用AIGC技术风格化，**转化为四季风景矢量插画，折线图将作为山峰起伏的基础轮廓参考，将每月的步数变化巧妙地融入到四季的山峰起伏之中。** 每一个山峰的高低不仅代表了该月的活动量，也象征着挑战与成就，激励用户追求更高的健康目标。
 
 <!-- 这是一张图片，ocr 内容为： -->
 ![](https://cdn.nlark.com/yuque/0/2024/png/35685209/1714043327811-5610863b-a78d-4353-8a83-05af1be6a4fa.png)
@@ -91,6 +91,7 @@ eg:
 ![](https://cdn.nlark.com/yuque/0/2024/png/35685209/1714045322830-abfc25bf-dcde-424c-a727-b04701efc681.png)
 
 <details class="lake-collapse"><summary id="uec338637"><span class="ne-text" style="color: var(--yq-text-primary); font-size: 14px">Prompts</span></summary><p id="uf13111b0" class="ne-p" style="text-align: left"><span class="ne-text" style="color: rgb(143,149,158)">Spring, green mountains, green grassland with small flowers and plants growing on the roadside, simple background, minimalism flat graphic composition abstract Memphis style, flat illustration style, house far away at foot of mountain, flat design, simple vector graphic style, green color tone, cute, high resolution, high detail, high quality, high definition, high definition, high resolution, high resolution --ar 9:16 --niji 5</span></p><p id="udd59192c" class="ne-p" style="text-align: left"><span class="ne-text" style="color: rgb(143,149,158)">Summer, pink mountains, cherry blossom, sunshine, colou</span><span class="ne-text" style="color: rgb(143,149,158)">r</span><span class="ne-text" style="color: rgb(143,149,158)">ful flowers and plants growing on the roadside, blue sky, simple background, minimalism flat graphic composition abstract Memphis style, flat illustration style, flat design, simple vector graphic style, green color tone, cute, high resolution, high detail, high quality, high definition, high definition, high resolution, high resolution --ar 9:16 --niji 5</span></p><p id="u72faa12d" class="ne-p" style="text-align: left"><span class="ne-text" style="color: rgb(143,149,158)">autumn, yellow mountains, orange leaves, autumn leaves, yellow tune, simple background, minimalism flat graphic composition abstract Memphis style, flat illustration style, flat design, simple vector graphic style, green color tone, cute, high resolution, high detail, high quality, high definition, high definition, high resolution, high resolution --ar 9:16 --niji 5</span></p><p id="u27531c65" class="ne-p" style="text-align: left"><span class="ne-text" style="color: rgb(143,149,158)">winter, snowy, white mountains, snow-covered mountains, light colour, simple background, light blue tone, minimalism flat graphic composition abstract Memphis style, flat illustration style, flat design, simple vector graphic style, green color tone, cute, high resolution, high detail, high quality, high definition, high definition, high resolution, high resolution --ar 9:16 --niji 5</span></p></details>
+
 ### **Comfyui工作流**  
 
 <!-- 这是一张图片，ocr 内容为： -->
